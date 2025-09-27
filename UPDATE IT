@@ -1,0 +1,718 @@
+floating = {
+  LinearLayout,
+  layout_width = "-1",
+  layout_height = "-1",
+  background = "0xFFFF009B",
+  {
+    CardView,
+    id = "win_mainview",
+    layout_width = "80%w",
+    layout_height = "270dp",
+    background = "0xFFFF0000",
+    CardElevation = "5dp",
+    {
+      LinearLayout,
+      orientation = "vertical",
+      layout_width = "fill_parent",
+      background = "transparent",
+      {
+        LinearLayout,
+        layout_width = "fill",
+        background = "0xFF00FFFF",
+        {
+          LinearLayout,
+          layout_height = "5.5%h",
+          layout_width = "fill",
+          gravity = "center",
+          id = "XCANDIE",
+          background = "0xFF00FFFF",
+          {
+            TextView,
+            text = "  ORETOTNAK INJECTOR",
+            textSize = "20dp",
+            textColor = "0xFFFFFFFF",
+            layout_gravity = "center",
+            gravity = "center",
+            id = "tittle",
+            Typeface=Typeface.defaultFromStyle(Typeface.BOLD);
+          };
+          {
+            LinearLayout,
+            gravity = "end",
+            layout_height = "wrap",
+            layout_width = "fill",
+            {
+              ImageView,
+              id = "ex",
+              layout_width = "30dp",
+              layout_height = "30dp",
+              src = "img/drawable/ex.png",
+              colorFilter="0xFF20b2aa";
+              layout_marginLeft = "5dp",
+              layout_marginRight = "10dp"
+            };
+            {
+              ImageView,
+              id = "close",
+              layout_width = "30dp",
+              layout_height = "30dp",
+              src = "img/drawable/close.png",
+              colorFilter="0xFFC4B2AA";
+              layout_marginLeft = "5dp",
+              layout_marginRight = "10dp"
+            }
+          }
+        }
+      },
+      {
+        LinearLayout,
+        layout_height = "0.9%h",
+        layout_width = "2%w"
+      },
+      {
+        HorizontalScrollView,
+        layout_height = "fill",
+        layout_width = "fill",
+        background = "transparent",
+        {
+          LinearLayout,
+          layout_height = "fill",
+          layout_gravity = "center",
+          layout_width = "fill",
+          background = "transparent",
+          {
+
+            CardView;
+            background="transparent";
+            layout_gravity="center";
+            layout_width="24.2%w";
+            layout_height="4.5%h";
+            id="menu1";
+            {
+              LinearLayout;
+              layout_gravity="center";
+              background="transparent";
+              layout_width="match_parent";
+              gravity="center";
+              layout_height="fill";
+              orientation="vertical";
+              {
+                TextView;
+                text="PROTECTION";
+                textSize="17.5sp";
+                textColor="0xA09B9B9B";
+                id="text1";
+              }
+            }
+          },
+          {
+            LinearLayout;
+            layout_width="1.5%w";
+          };
+          {
+            CardView;
+            background="transparent";
+            layout_gravity="center";
+            layout_width="24.2%w";
+            layout_height="4.5%h";
+            id="menu2";
+            {
+              LinearLayout;
+              layout_gravity="center";
+              background="transparent";
+              layout_width="match_parent";
+              gravity="center";
+              layout_height="fill";
+              orientation="vertical";
+              {
+                TextView;
+                text="MEMORY";
+                textSize="17.5sp";
+                textColor="0xA0FFFFFF";
+                id="text2";
+              }
+            }
+          },
+          {
+            LinearLayout;
+            layout_width="1.5%w";
+          };
+          {
+            CardView;
+            background="transparent";
+            layout_gravity="center";
+            layout_width="24.2%w";
+            layout_height="4.5%h";
+            id="menu3";
+            {
+              LinearLayout;
+              layout_gravity="center";
+              background="transparent";
+              layout_width="match_parent";
+              gravity="center";
+              layout_height="fill";
+              orientation="vertical";
+              {
+                TextView;
+                text="VISUAL";
+                textSize="17.5sp";
+                textColor="0xA09B9B9B";
+                id="text3";
+              }
+            }
+          }
+        }
+      },
+      {
+        PageView,
+        id = "pg",
+        layout_width = "fill",
+        layout_height = "fill",
+        pages = {
+          {
+            LinearLayout,
+            orientation = "vertical",
+            padding = "5",
+            id = "revanganteng",
+            {
+              ScrollView,
+              layout_width = "fill_parent",
+              layout_height = "fill",
+              layout_gravity = "center_horizontal",
+              {
+                LinearLayout,
+                layout_height = "-1",
+                layout_width = "-1",
+                orientation = "vertical",
+                {
+                  LinearLayout,
+                  id = "_drawer_header",
+                  layout_height = "-2",
+                  layout_width = "-1",
+                  orientation = "vertical",
+                  {
+                    LinearLayout,
+                    layout_height = "-1",
+                    layout_width = "-1",
+                    orientation = "vertical",
+                    padding = "20",
+                    {
+                      LinearLayout,
+                      orientation = "horizontal",
+                      layout_height = "10",
+                      layout_width = "-1"
+                    },
+                    {
+                      TextView;
+                      text="  Protection Features";
+                      textColor="0xFFFF0000";
+                      id="protec";
+                      textSize="11sp";
+                      layout_gravity="center";
+                      gravity="left";
+                      layout_width="fill";
+                      layout_height="2.2%h";
+                      Typeface=Typeface.defaultFromStyle(Typeface.BOLD);
+                    };
+                    {
+                      Switch,
+                      layout_width = "fill",
+                      layout_height = "wrap",
+                      textColor = "0xB9FFFFFF",
+                      text = "BYPASS GARENA",
+                      id = "Bypass",
+                      textSize = "12dp"
+                    },
+                    {
+                      TextView,
+                      layout_width = "fill",
+                      layout_height = "wrap",
+                      textColor = "0xB9AAAAAA",
+                      text = "EXECUTE THIS ON GARENA LOGO",
+                      id = "",
+                      textSize = "9.8dp",
+                      Typeface=Typeface.defaultFromStyle(Typeface.ITALIC);
+                    },
+                    {
+                      Switch,
+                      layout_width = "fill",
+                      layout_height = "wrap",
+                      textColor = "0xB9FFFFFF",
+                      text = "SKIP TUTORIAL",
+                      id = "skip",
+                      textSize = "12dp"
+
+                    },
+                    {
+                      TextView;
+                      text="  FPS MENU";
+                      textColor="0xFFFF0000";
+                      id="grap";
+                      textSize="11sp";
+                      layout_gravity="center";
+                      gravity="left";
+                      layout_width="fill";
+                      layout_height="2.2%h";
+                      Typeface=Typeface.defaultFromStyle(Typeface.BOLD);
+                    };
+                    {
+                      Switch,
+                      layout_width = "fill",
+                      layout_height = "wrap",
+                      textColor = "0xB9FFFFFF",
+                      text = " 180 FPS",
+                      layout_marginBottom="5dp";
+                      id = "fps",
+                      textSize = "13.5dp"
+                    };
+                    {
+                      Switch,
+                      layout_width = "fill",
+                      layout_height = "wrap",
+                      textColor = "0xB9FFFFFF",
+                      text = " UNLOCK FRAMERATE",
+                      layout_marginBottom="5dp";
+                      id = "frame",
+                      textSize = "13.5dp"
+                    }
+                  }
+                }
+              }
+            }
+          },
+          {
+            LinearLayout,
+            orientation = "vertical",
+            padding = "5",
+            id = "kontol",
+            {
+              ScrollView,
+              layout_width = "fill_parent",
+              layout_height = "fill",
+              layout_gravity = "center_horizontal",
+              {
+                LinearLayout,
+                layout_height = "-1",
+                layout_width = "-1",
+                orientation = "vertical",
+                {
+                  LinearLayout,
+                  id = "_drawer_header",
+                  layout_height = "-2",
+                  layout_width = "-1",
+                  orientation = "vertical",
+                  {
+                    LinearLayout,
+                    layout_height = "-1",
+                    layout_width = "-1",
+                    orientation = "vertical",
+                    padding = "20",
+                    {
+                      TextView;
+                      text="  SeekBar Features";
+                      textColor="0xFFFF0000";
+                      id="ad";
+                      textSize="11sp";
+                      layout_gravity="center";
+                      gravity="left";
+                      layout_width="fill";
+                      layout_height="2.2%h";
+                      Typeface=Typeface.defaultFromStyle(Typeface.BOLD);
+                    };
+                    {
+                      LinearLayout;
+                      layout_height="wrap";
+                      layout_width="fill";
+                      orientation="vertical";
+                      {
+                        LinearLayout;
+                        orientation="horizontal";
+                        layout_height="wrap";
+                        layout_width="fill";
+                        layout_marginTop="11dp";
+                        id="";
+
+                      };
+
+                      {
+
+
+                        TextView;
+                        text="ᴀɪᴍʙᴏᴛ (0%)";
+                        textColor="0xFFFFFFFF";
+                        textSize="15sp";
+                        layout_width="fill";
+                        layout_height="wrap";
+                        layout_gravity="center";
+                        id="aimbot_text";
+                      };
+                      {
+                        SeekBar;
+                        layout_width="fill";
+                        layout_height="wrap";
+                        max=100;
+                        progress=0;
+                        id="aimbot_seekbar";
+                      };
+                      {
+                        TextView;
+                        text="sɴᴏᴡʙᴏᴀʀᴅ (0%)";
+                        textColor="0xFFFFFFFF";
+                        textSize="15sp";
+                        layout_width="fill";
+                        layout_height="wrap";
+                        layout_gravity="center";
+                        id="snowboard_text";
+                      };
+                      {
+                        SeekBar;
+                        layout_width="fill";
+                        layout_height="wrap";
+                        max=100;
+                        progress=0;
+                        id="snowboard_seekbar";
+
+                      };
+                      {
+                        TextView;
+                        text="  Memory Features";
+                        textColor="0xFFFF0000";
+                        id="sik";
+                        textSize="11sp";
+                        layout_gravity="center";
+                        gravity="left";
+                        layout_width="fill";
+                        layout_height="2.2%h";
+                        Typeface=Typeface.defaultFromStyle(Typeface.BOLD);
+
+                      };
+                      {
+                        Switch,
+                        layout_width = "fill",
+                        layout_height = "wrap",
+                        textColor = "0xB9FFFFFF",
+                        text = " WALK UNDERWATER (BR)",
+                        layout_marginBottom="5dp";
+                        id = "nospecdelay",
+                        textSize = "13.5dp"
+
+                      };
+                      {
+                        Switch,
+                        layout_width = "fill",
+                        layout_height = "wrap",
+                        textColor = "0xB9FFFFFF",
+                        text = " SHORT EXECUTION",
+                        layout_marginBottom="5dp";
+                        id = "exe",
+                        textSize = "13.5dp"
+
+                      };
+                      {
+                        Switch,
+                        layout_width = "fill",
+                        layout_height = "wrap",
+                        textColor = "0xB9FFFFFF",
+                        text = " NO PARACHUTE",
+                        layout_marginBottom="5dp";
+                        id = "noparachute",
+                        textSize = "13.5dp"
+
+                      };
+                      {
+                        Switch,
+                        layout_width = "fill",
+                        layout_height = "wrap",
+                        textColor = "0xB9FFFFFF",
+                        text = " PUMP BOOST",
+                        layout_marginBottom="5dp";
+                        id = "pump",
+                        textSize = "13.5dp"
+                      };
+                      {
+                        TextView;
+                        text="  Weapon Features";
+                        textColor="0xB9FFFFFF";
+                        id="mem";
+                        textSize="11sp";
+                        layout_gravity="center";
+                        gravity="left";
+                        layout_width="fill";
+                        layout_height="2.2%h";
+                        Typeface=Typeface.defaultFromStyle(Typeface.BOLD);
+                      };
+                      {
+                        Switch,
+                        layout_width = "fill",
+                        layout_height = "wrap",
+                        textColor = "0xB9FFFFFF",
+                        text = " NO RECOIL",
+                        layout_marginBottom="5dp";
+                        id = "recoil",
+                        textSize = "13.5dp"
+                      };
+                      {
+                        Switch,
+                        layout_width = "fill",
+                        layout_height = "wrap",
+                        textColor = "0xB9FFFFFF",
+                        text = " NO RELOAD",
+                        layout_marginBottom="5dp";
+                        id = "reload",
+                        textSize = "13.5dp"
+                      };
+                      {
+                        Switch,
+                        layout_width = "fill",
+                        layout_height = "wrap",
+                        textColor = "0xB9FFFFFF",
+                        text = " NO SPREAD",
+                        layout_marginBottom="5dp";
+                        id = "spread",
+                        textSize = "13.5dp"
+                      };
+                      {
+                        Switch,
+                        layout_width = "fill",
+                        layout_height = "wrap",
+                        textColor = "0xB9FFFFFF",
+                        text = " HITBOX EXTEND",
+                        layout_marginBottom="5dp";
+                        id = "hitbox",
+                        textSize = "13.5dp"
+                      };
+                      {
+                        Switch,
+                        layout_width = "fill",
+                        layout_height = "wrap",
+                        textColor = "0xB9FFFFFF",
+                        text = " UNLI AMMO",
+                        layout_marginBottom="5dp";
+                        id = "unliammo",
+                        textSize = "13.5dp"
+                      };
+                      {
+                        Switch,
+                        layout_width = "fill",
+                        layout_height = "wrap",
+                        textColor = "0xB9FFFFFF",
+                        text = " FAST SCOPE",
+                        layout_marginBottom="5dp";
+                        id = "scope",
+                        textSize = "13.5dp"
+                      };
+                      {
+                        Switch,
+                        layout_width = "fill",
+                        layout_height = "wrap",
+                        textColor = "0xB9FFFFFF",
+                        text = " FAST SWITCH",
+                        layout_marginBottom="5dp";
+                        id = "switchh",
+                        textSize = "13.5dp"
+                      };
+
+
+
+
+
+
+
+
+
+                    }
+                  }
+                }
+              }
+            }
+          },
+          {
+            LinearLayout,
+            orientation = "vertical",
+            padding = "5",
+            id = "candieoo",
+            {
+              ScrollView,
+              layout_width = "fill_parent",
+              layout_height = "fill",
+              layout_gravity = "center_horizontal",
+              {
+                LinearLayout,
+                layout_height = "-1",
+                layout_width = "-1",
+                orientation = "vertical",
+                {
+                  LinearLayout,
+                  id = "_drawer_header",
+                  layout_height = "-2",
+                  layout_width = "-1",
+                  orientation = "vertical",
+                  {
+                    LinearLayout,
+                    layout_height = "-1",
+                    layout_width = "-1",
+                    orientation = "vertical",
+                    padding = "20",
+                    {
+                      TextView;
+                      text="  Visual Features";
+                      textColor="0xFFFF0000";
+                      backgroundColor="0xFF590000";
+                      id="weapon";
+                      textSize="11sp";
+                      layout_gravity="center";
+                      gravity="left";
+                      layout_width="fill";
+                      layout_height="2.2%h";
+                      layout_marginBottom="6.5dp";
+                      Typeface=Typeface.defaultFromStyle(Typeface.BOLD);
+                    },
+                    {
+                      Switch,
+                      layout_width = "fill",
+                      layout_height = "wrap",
+                      textColor = "0xB9FFFFFF",
+                      text = " WALLHACK Y/B",
+                      layout_marginBottom="5dp";
+                      id = "wallhack",
+                      textSize = "13.5dp"
+                    },
+                    {
+                      Switch,
+                      layout_width = "fill",
+                      layout_height = "wrap",
+                      textColor = "0xB9FFFFFF",
+                      text = " BR TAGS",
+                      layout_marginBottom="5dp";
+                      id = "tags",
+                      textSize = "13.5dp"
+                    },
+                    {
+                      Switch,
+                      layout_width = "fill",
+                      layout_height = "wrap",
+                      textColor = "0xB9FFFFFF",
+                      text = " ADVANCE UAV",
+                      layout_marginBottom="5dp";
+                      id = "uav",
+                      textSize = "13.5dp"
+
+                    };
+                    {
+                      TextView;
+                      text="  SKIN HACKS";
+                      textColor="0xFFFF0000";
+                      backgroundColor="0xFF008080";
+                      id="view";
+                      textSize="11sp";
+                      layout_gravity="center";
+                      gravity="left";
+                      layout_width="fill";
+                      layout_height="2.2%h";
+                      Typeface=Typeface.defaultFromStyle(Typeface.BOLD);
+                    };
+                    {
+                      TextView,
+                      layout_width = "fill",
+                      layout_height = "wrap",
+                      textColor = "0xB9AAAAAA",
+                      text = " DOWNLOAD THE SKIN FIRST",
+                      id = "",
+                      textSize = "9.8dp",
+                      Typeface=Typeface.defaultFromStyle(Typeface.ITALIC);
+                      textSize = "13.5dp"
+                    };
+                    {
+                      CheckBox,
+                      layout_width = "fill",
+                      layout_height = "wrap",
+                      textColor = "0xB9FFFFFF",
+                      text = " AK117 MEMENTO",
+                      layout_marginBottom="5dp";
+                      id = "ak117",
+                      textSize = "13.5dp"
+                    };
+                    {
+                      CheckBox,
+                      layout_width = "fill",
+                      layout_height = "wrap",
+                      textColor = "0xB9FFFFFF",
+                      text = " AK117 BAIYUEKUI",
+                      layout_marginBottom="5dp";
+                      id = "W_1031",
+                      textSize = "13.5dp"
+                    };
+                    {
+
+                      CheckBox,
+                      layout_width = "fill",
+                      layout_height = "wrap",
+                      textColor = "0xB9FFFFFF",
+                      text = " AK117 LAVA REMIX",
+                      layout_marginBottom="5dp";
+                      id = "skin8",
+                      textSize = "13.5dp"
+                    };
+                    {
+
+                      CheckBox,
+                      layout_width = "fill",
+                      layout_height = "wrap",
+                      textColor = "0xB9FFFFFF",
+                      text = " LOCUS ELECTRON",
+                      layout_marginBottom="5dp";
+                      id = "W_1033",
+                      textSize = "13.5dp"
+                    };
+                    {
+
+                      CheckBox,
+                      layout_width = "fill",
+                      layout_height = "wrap",
+                      textColor = "0xB9FFFFFF",
+                      text = " HOLY FUCKER",
+                      layout_marginBottom="5dp";
+                      id = "skina",
+                      textSize = "13.5dp"
+                    };
+                    {
+                      CheckBox,
+                      textSize="10dp";
+                      text = "HS SONGSTRESS",
+                      textColor = "0xFFFFFFFF",
+                      id = "s",
+                      layout_height = "wrap",
+                      layout_width = "fill"
+
+                    },
+                    {
+                      CheckBox,
+                      layout_width = "fill",
+                      layout_height = "wrap",
+                      textColor = "0xB9FFFFFF",
+                      text = " DLQ33 LOTUS FLAME",
+                      layout_marginBottom="5dp";
+                      id = "lotus",
+                      textSize = "13.5dp"
+                    };
+                    {
+                      CheckBox,
+                      layout_width = "fill",
+                      layout_height = "wrap",
+                      textColor = "0xB9FFFFFF",
+                      text = " DLQ33 ZEALOT",
+                      layout_marginBottom="5dp";
+                      id = "zealot",
+
+
+                    }
+                  }
+                }
+              }
+            }
+          }
+        }
+      }
+    }
+  }
+}
